@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar bg-base-100 shadow-sm">
+        <div class="navbar-start">
+            <div class="dropdown">
+                <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h8m-8 6h16" />
+                    </svg>
+                </div>
+                <ul tabindex="-1"
+                    class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+
+                    <!-- ................text Style..................................... -->
+
+
+                    <li class="text-2xl text-blue-400"><a href="">Home</a></li>
+                    <li>
+                        <details>
+                            <summary>Service</summary>
+                            <ul class="p-2 bg-base-100 w-40 z-1">
+                                <li class="text-2xl text-blue-400"><a href="/service 1.html">Service 1</a></li>
+                                <li class="text-2xl text-blue-400"><a href="/service 2.html">Service 2</a></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li class="text-2xl text-blue-400"><a href="/About.html">About</a></li>
+                    <li class="text-2xl text-blue-400"><a href="/portfolio.html">Portfolio</a></li>
+                    <li class="text-2xl text-blue-400"><a href="/gallery.html">Gallery</a></li>
+                    <li class="text-2xl text-blue-400"><a href="/contact.html">Contact</a></li>
+                    <li class="text-2xl text-blue-400"><a href="/love.html">Love</a></li>
+                </ul>
+            </div>
+            <a class=" text-xl"><img class="btn btn-ghost w-20 h-15" src="/Asset/Logo bg.jpg" alt=""></a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li class="text-2xl text-blue-400"><a href="">Home</a></li>
+                <li>
+                    <details>
+                        <summary class="text-2xl text-blue-400">Service</summary>
+                        <ul class="p-2 bg-base-100 w-40 z-1">
+                            <li class="text-2xl text-blue-400"><a href="">Service 1</a></li>
+                            <li class="text-2xl text-blue-400"><a href="">Service 2</a></li>
+                        </ul>
+                    </details>
+                </li>
+                <li class="text-2xl text-blue-400"><a href="">About</a></li>
+                <li class="text-2xl text-blue-400"><a href="">Portfolio</a></li>
+                <li class="text-2xl text-blue-400"><a href="">Gallery</a></li>
+                <li class="text-2xl text-blue-400"><a href="">Contact</a></li>
+                <li class="text-2xl text-blue-400"><a href="">Love</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <a class="btn">Log in</a>
+        </div>
+    </div>
+
+    <!-- document part -->
+    <h1 class="text-center text-blue-700"> Doccument history </h1>
+
+    <div class="parent grid grid-cols-1 lg:grid-cols-3 sm:grid-cols-2  gap-10 place-items-center px-4">
+
+        <div class="card bg-base-100 w-96 shadow-sm">
+            <figure>
+                <img src="/Asset/Libration war.jpg" alt="Shoes" />
+            </figure>
+            <div class="card-body">
+                <h2 class="card-title">Treaties</h2>
+
+                <!-- <div class="card-actions justify-end"> -->
+                <!-- Open the modal using ID.showModal() method -->
+                <button class="btn bg-blue-400 text-white" onclick="my_modal_1.showModal()">Learn more</button>
+                <dialog id="my_modal_1" class="modal">
+                    <div class="modal-box">
+                        <h3 class="text-lg font-bold">Treaties</h3>
+                        <p class="py-4">Type: our historical moment</p>
+                        <p>decscription: Lorem ipsum dolor sit amet consectetur adipisicing elit. Optio, officia.</p>
+                        <p>date: 28-043-290209</p>
+                        <p>source: mofiz</p>
+
+                        <div class="modal-action">
+                            <form method="dialog">
+                                <!-- if there is a button in form, it will close the modal -->
+                                <button class="btn">Close</button>
+                            </form>
+                        </div>
+                    </div>
+                </dialog>
+            </div>
+        </div>
+    <div class="card bg-base-100 w-96 shadow-sm">
+        <figure>
+            <img src="/Asset/Libration war.jpg" alt="Shoes" />
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title">Treaties</h2>
+
+            <!-- <div class="card-actions justify-end"> -->
+            <!-- Open the modal using ID.showModal() method -->
+            <button class="btn bg-blue-400 text-white" onclick="my_modal_2.showModal()">Learn more</button>
+            <dialog id="my_modal_2" class="modal">
+                <div class="modal-box">
+                    <h3 class="text-lg font-bold">Treaties</h3>
+                    <p class="py-4">Type: our historical moment</p>
+                    <p>decscription: Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, laudantium. Lorem
+                        ipsum dolor sit amet consectetur adipisicing elit. Optio, officia.</p>
+                    <p>date: 28-043-290209</p>
+                    <p>source: mofiz</p>
+
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <!-- if there is a button in form, it will close the modal -->
+                            <button class="btn">Close</button>
+                        </form>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </div>
+    <div class="card bg-base-100 w-96 shadow-sm">
+        <figure>
+            <img src="/Asset/Libration war.jpg" alt="Shoes" />
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title">Treaties</h2>
+
+            <!-- <div class="card-actions justify-end"> -->
+            <!-- Open the modal using ID.showModal() method -->
+            <button class="btn bg-blue-400 text-white" onclick="my_modal_3.showModal()">Learn more</button>
+            <dialog id="my_modal_3" class="modal">
+                <div class="modal-box">
+                    <h3 class="text-lg font-bold">Treaties</h3>
+                    <p class="py-4">Type: our historical moment</p>
+                    <p>decscription: Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, laudantium. Lorem
+                        ipsum dolor sit amet consectetur adipisicing elit. Optio, officia.</p>
+                    <p>date: 28-043-290209</p>
+                    <p>source: mofiz</p>
+
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <!-- if there is a button in form, it will close the modal -->
+                            <button class="btn">Close</button>
+                        </form>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </div>
+    <div class="card bg-base-100 w-96 shadow-sm">
+        <figure>
+            <img src="/Asset/Libration war.jpg" alt="Shoes" />
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title">Treaties</h2>
+
+            <!-- <div class="card-actions justify-end"> -->
+            <!-- Open the modal using ID.showModal() method -->
+            <button class="btn bg-blue-400 text-white" onclick="my_modal_4.showModal()">Learn more</button>
+            <dialog id="my_modal_4" class="modal">
+                <div class="modal-box">
+                    <h3 class="text-lg font-bold">Treaties</h3>
+                    <p class="py-4">Type: our historical moment</p>
+                    <p>decscription: Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, laudantium. Lorem
+                        ipsum dolor sit amet consectetur adipisicing elit. Optio, officia.</p>
+                    <p>date: 28-043-290209</p>
+                    <p>source: mofiz</p>
+
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <!-- if there is a button in form, it will close the modal -->
+                            <button class="btn">Close</button>
+                        </form>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </div>
+    <div class="card bg-base-100 w-96 shadow-sm">
+        <figure>
+            <img src="/Asset/Libration war.jpg" alt="Shoes" />
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title">Treaties</h2>
+
+            <!-- <div class="card-actions justify-end"> -->
+            <!-- Open the modal using ID.showModal() method -->
+            <button class="btn bg-blue-400 text-white" onclick="my_modal_5.showModal()">Learn more</button>
+            <dialog id="my_modal_5" class="modal">
+                <div class="modal-box">
+                    <h3 class="text-lg font-bold">Treaties</h3>
+                    <p class="py-4">Type: our historical moment</p>
+                    <p>decscription: Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, laudantium. Lorem
+                        ipsum dolor sit amet consectetur adipisicing elit. Optio, officia.</p>
+                    <p>date: 28-043-290209</p>
+                    <p>source: mofiz</p>
+
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <!-- if there is a button in form, it will close the modal -->
+                            <button class="btn">Close</button>
+                        </form>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </div>
+    <div class="card bg-base-100 w-96 shadow-sm">
+        <figure>
+            <img src="/Asset/Libration war.jpg" alt="Shoes" />
+        </figure>
+        <div class="card-body">
+            <h2 class="card-title">Treaties</h2>
+
+            <!-- <div class="card-actions justify-end"> -->
+            <!-- Open the modal using ID.showModal() method -->
+            <button class="btn bg-blue-400 text-white" onclick="my_modal_6.showModal()">Learn more</button>
+            <dialog id="my_modal_6" class="modal">
+                <div class="modal-box">
+                    <h3 class="text-lg font-bold">Treaties</h3>
+                    <p class="py-4">Type: our historical moment</p>
+                    <p>decscription: Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex, laudantium. Lorem
+                        ipsum dolor sit amet consectetur adipisicing elit. Optio, officia.</p>
+                    <p>date: 28-043-290209</p>
+                    <p>source: mofiz</p>
+
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <!-- if there is a button in form, it will close the modal -->
+                            <button class="btn">Close</button>
+                        </form>
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--..................... Footer............................................ -->
+
+    <footer class="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+        <aside>
+            <p>Copyright ©-2026, Time: <Span id="demo"></Span> - All right reserved by ACME Industries Ltd</p>
+        </aside>
+    </footer>
+
+
+
+    <script src="main.js"></script>
+</body>
+
+</html>
